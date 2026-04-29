@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only strings still needed — Compose uses these via stringResource() -->
+    <string name="app_name">Intercom</string>
+    <!-- Notification channel (used in IntercomForegroundService.kt) -->
+    <string name="notif_channel_name">Intercom Service</string>
+    <string name="notif_channel_desc">Active intercom session</string>
+</resources>

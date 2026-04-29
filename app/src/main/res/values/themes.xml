@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Compose Migration:
+        - All color definitions moved to Theme.kt (Color objects)
+        - All typography moved to Theme.kt (IntercomTypography)
+        - All shape/button/card styles moved to Theme.kt (MaterialTheme)
+        - This file only keeps the bare minimum Window theme Android needs
+          before Compose takes over rendering
+    -->
+    <style name="Theme.IntercomApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Window background matches Compose Navy so there's no flash on launch -->
+        <item name="android:windowBackground">#FF0D1B2A</item>
+        <item name="android:statusBarColor">#FF070E16</item>
+        <item name="android:navigationBarColor">#FF070E16</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

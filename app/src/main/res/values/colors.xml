@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Compose Migration:
+        All colors are defined as Kotlin Color objects in Theme.kt.
+        This file is intentionally minimal — only kept because Android's
+        theme system (themes.xml) cannot reference Kotlin Color objects directly.
+    -->
+    <color name="navy">#FF0D1B2A</color>
+    <color name="navy_dark">#FF070E16</color>
+    <color name="accent">#FF00E5A0</color>
+</resources>
